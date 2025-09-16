@@ -5,7 +5,7 @@ function isEnoughCapacity(products, containerSize) {
   for (const value of values) {
     totalValue += value;
   }
-  return true ? totalValue <= containerSize : false;
+  return  totalValue <= containerSize;
 }
 
 console.log(isEnoughCapacity({ apples: 2, grapes: 3, carrots: 1 }, 8)); // true
